@@ -242,7 +242,6 @@
 - [Art. 236.](art-236.md)
 - [Art. 237.](art-237.md)
 - [Art. 238.](art-238.md)
-- [Art. 239.](art-239.md)
 - [Art. 240.](art-240.md)
 - [Art. 241.](art-241.md)
 - [Art. 242.](art-242.md)

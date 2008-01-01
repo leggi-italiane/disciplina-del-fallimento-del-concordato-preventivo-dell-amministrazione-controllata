@@ -2,7 +2,7 @@
 
 (Disposizioni in materia di incompetenza).
 
-La sentenza che dichiara l'incompetenza e' trasmessa in copia al tribunale dichiarato incompetente, il quale dispone con decreto l'immediata trasmissione degli atti a quello competente. Allo stesso modo provvede il tribunale che dichiara la propria incompetenza.
+Il provvedimento che dichiara l'incompetenza e' trasmesso in copia al tribunale dichiarato incompetente, il quale dispone con decreto l'immediata trasmissione degli atti a quello competente. Allo stesso modo provvede il tribunale che dichiara la propria incompetenza.
 
 Il tribunale dichiarato competente, entro venti giorni dal ricevimento degli atti, se non richiede d'ufficio il regolamento di competenza ai sensi dell'articolo 45 del codice di procedura civile, dispone la prosecuzione della procedura fallimentare, provvedendo alla nomina del giudice delegato e del curatore.
 

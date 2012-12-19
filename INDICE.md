@@ -32,6 +32,7 @@
 - [Art. 29.](art-029.md)
 - [Art. 30.](art-030.md)
 - [Art. 31.](art-031.md)
+- [Art. 31-bis.](art-031-bis.md)
 - [Art. 32.](art-032.md)
 - [Art. 33.](art-033.md)
 - [Art. 34.](art-034.md)

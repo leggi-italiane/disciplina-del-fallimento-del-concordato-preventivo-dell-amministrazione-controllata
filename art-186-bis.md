@@ -16,6 +16,8 @@ Fermo quanto previsto nell'articolo 169-bis, i contratti in corso di esecuzione 
 
 L'ammissione al concordato preventivo non impedisce la continuazione di contratti pubblici se il professionista designato dal debitore di cui all'articolo 67 ha attestato la conformita' al piano e la ragionevole capacita' di adempimento. Di tale continuazione puo' beneficiare, in presenza dei requisiti di legge, anche la societa' cessionaria o conferitaria d'azienda o di rami d'azienda cui i contratti siano trasferiti. Il giudice delegato, all'atto della cessione o del conferimento, dispone la cancellazione delle iscrizioni e trascrizioni.
 
+Successivamente al deposito del ricorso, la partecipazione a procedure di affidamento di contratti pubblici deve essere autorizzata dal tribunale, acquisito il parere del commissario giudiziale, se nominato; in mancanza di tale nomina, provvede il tribunale.
+
 L'ammissione al concordato preventivo non impedisce la partecipazione a procedure di assegnazione di contratti pubblici, quando l'impresa presenta in gara:
 
 a) una relazione di un professionista in possesso dei requisiti di cui all'articolo 67, terzo comma, lettera d), che attesta la conformita' al piano e la ragionevole capacita' di adempimento del contratto;

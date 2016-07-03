@@ -14,13 +14,13 @@ c) le azioni risarcitorie, recuperatorie o revocatorie da esercitare ed il loro 
 
 d) le possibilita' di cessione unitaria dell'azienda, di singoli rami, di beni o di rapporti giuridici individuabili in blocco;
 
-e) le condizioni della vendita dei singoli cespiti ;
+e) le condizioni della vendita dei singoli cespiti;
 
 f) il termine entro il quale sara' completata la liquidazione dell'attivo.
 
 Il termine di cui alla lettera f) del precedente comma non puo' eccedere due anni dal deposito della sentenza di fallimento. Nel caso in cui, limitatamente a determinati cespiti dell'attivo, il curatore ritenga necessario un termine maggiore, egli e' tenuto a motivare specificamente in ordine alle ragioni che giustificano tale maggior termine.
 
-Il curatore , fermo restando quanto disposto dall'articolo 107, puo' essere autorizzato dal giudice delegato ad affidare ad altri professionisti o societa' specializzate alcune incombenze della procedura di liquidazione dell'attivo.
+Il curatore, fermo restando quanto disposto dall'articolo 107, puo' essere autorizzato dal giudice delegato ad affidare ad altri professionisti o societa' specializzate alcune incombenze della procedura di liquidazione dell'attivo.
 
 Il comitato dei creditori puo' proporre al curatore modifiche al programma presentato. PERIODO SOPPRESSO DAL D.LGS. 12 SETTEMBRE 2007, N. 169.
 
@@ -32,4 +32,4 @@ Il curatore, previa autorizzazione del comitato dei creditori, puo' non acquisir
 
 Il programma approvato e' comunicato al giudice delegato che autorizza l'esecuzione degli atti a esso conformi.
 
-Il mancato rispetto dei termini previsti dal programma di liquidazione senza giustificato motivo e' giusta causa di revoca del curatore.
+Il mancato rispetto dei termini previsti dal programma di liquidazione senza giustificato motivo e' giusta causa di revoca del curatore. E' altresi' giusta causa di revoca, in presenza di somme disponibili per la ripartizione, il mancato rispetto dell'obbligo di cui all'articolo 110 primo comma.

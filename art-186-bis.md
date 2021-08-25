@@ -10,7 +10,7 @@ a) il piano di cui all'articolo 161, secondo comma, lettera e), deve contenere a
 
 b) la relazione del professionista di cui all'articolo 161, terzo comma, deve attestare che la prosecuzione dell'attivita' d'impresa prevista dal piano di concordato e' funzionale al miglior soddisfacimento dei creditori;
 
-c) il piano puo' prevedere, fermo quanto disposto dall'articolo 160, secondo comma, una moratoria fino a un anno dall'omologazione per il pagamento dei creditori muniti di privilegio, pegno o ipoteca, salvo che sia prevista la liquidazione dei beni o diritti sui quali sussiste la causa di prelazione. In tal caso, i creditori muniti di cause di prelazione di cui al periodo precedente non hanno diritto al voto.
+c) il piano puo' prevedere, fermo quanto disposto dall'articolo 160, secondo comma, una moratoria fino a due anni dall'omologazione per il pagamento dei creditori muniti di privilegio, pegno o ipoteca, salvo che sia prevista la liquidazione dei beni o diritti sui quali sussiste la causa di prelazione. In tal caso, i creditori muniti di cause di prelazione di cui al periodo precedente non hanno diritto al voto.
 
 Fermo quanto previsto nell'articolo 169-bis, i contratti in corso di esecuzione alla data di deposito del ricorso, anche stipulati con pubbliche amministrazioni, non si risolvono per effetto dell'apertura della procedura. Sono inefficaci eventuali patti contrari.
 
